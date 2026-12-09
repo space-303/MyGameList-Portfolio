@@ -2,6 +2,25 @@
 
 This page records development milestones. An entry is not a claim that a version has been publicly released.
 
+## v1.0.6 — build 117 · December 8, 2026
+
+**Status:** development candidate; CI pending, not distributed.
+
+- Six selectable dark theme presets with local persistence and previews.
+- Consolidated Settings, including a shared category for provider API keys.
+- Public release checks from the app, linking to release notes and Android APK downloads.
+- Separate personal/public builds with permanent signing and certificate checks required for releases.
+
+## v1.0.5 — build 116 · December 8, 2026
+
+**Status:** automated analysis, tests and Android APK compilation passed; not distributed.
+
+- Added user-managed API key setup links, masking, reveal and removal controls.
+- Moved credentials to Android-backed secure storage with migration support.
+- Introduced a separate public Android package to avoid replacing personal installations.
+
+Device testing, permanent signing and distribution review remain outstanding.
+
 ## v1.0.4 — build 115 · December 4, 2026 (Mountain Time)
 
 **Status:** development candidate; automated analysis, tests and Android APK build passed.
