@@ -31,13 +31,13 @@ Version 1.0.4 focuses on improving catalog search reliability, organizing Settin
 
 | Item | Status |
 | --- | --- |
-| Latest documented candidate | v1.0.4 (build 115) |
+| Latest verified candidate | v1.0.5 (build 116) |
 | Static analysis | Passed |
 | Automated tests | Passed |
 | Android APK compilation | Passed |
 | Public APK | Not yet published |
 
-The automated checks passed on December 4, 2026 (Mountain Time). These results do not establish that every interaction or external service has been tested on a physical device.
+Build 116 passed automated analysis, tests and APK compilation on December 8, 2026 (Mountain Time). Build 117 is in development; its checks are pending. These results do not establish that every interaction or external service has been tested on a physical device.
 
 ## Project documentation
 
@@ -47,7 +47,7 @@ The automated checks passed on December 4, 2026 (Mountain Time). These results d
 
 ## Availability
 
-This is the public project showcase. The working source repository is private. A separate v1.0.5 (build 116) public demonstration candidate is in preparation, with user-managed API keys and secure credential storage planned for verification. Publication remains subject to security, device testing, signing and third-party distribution review. No APK is available here yet.
+This is the public project showcase. The working source repository is private. A separate public demonstration candidate is in preparation. Build 116 passed CI with user-managed API keys and secure credential storage; build 117 adds the visual refresh and planned in-app update checks, pending verification. Publication remains subject to security, device testing, signing and third-party distribution review. No APK is available here yet.
 
 MyGameList stores the collection locally. Catalog search and remote artwork depend on external services; metadata and artwork remain subject to their respective providers' rights and terms.
 
