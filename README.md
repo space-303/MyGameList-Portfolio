@@ -41,12 +41,13 @@ The automated checks passed on December 4, 2026 (Mountain Time). These results d
 
 ## Project documentation
 
+- [API setup and privacy](docs/API_SETUP.md) — bring your own provider keys; offline use.
 - [Changelog](CHANGELOG.md) — features, improvements, fixes and build status.
 - [Product support case study](docs/CASE_STUDY.md) — development and troubleshooting approach.
 
 ## Availability
 
-This is the public project showcase. The working source repository is private. A public demonstration build is planned subject to security, device-testing and third-party distribution review. No APK is available here yet.
+This is the public project showcase. The working source repository is private. A separate v1.0.5 (build 116) public demonstration candidate is in preparation, with user-managed API keys and secure credential storage planned for verification. Publication remains subject to security, device testing, signing and third-party distribution review. No APK is available here yet.
 
 MyGameList stores the collection locally. Catalog search and remote artwork depend on external services; metadata and artwork remain subject to their respective providers' rights and terms.
 
