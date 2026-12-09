@@ -13,7 +13,7 @@ MyGameList uses your own provider credentials rather than a shared developer key
 2. Open **Settings → Library Tools → Cover artwork** and enter the key.
 3. Save it; use the visibility control or remove it when desired.
 
-The upcoming public candidate is designed to use Android-backed encrypted credential storage and default masking. This behavior is pending validation. Provider requests necessarily send the relevant credential to that provider. Never share your key, screenshot it, or include it in a repository or library export. No developer API key is supplied.
+Build 116 passed automated checks for Android-backed encrypted credential storage and default masking; device testing remains outstanding. The next candidate groups both keys under Settings → Catalog & providers. Provider requests necessarily send the relevant credential to that provider. Never share your key, screenshot it, or include it in a repository or library export. No developer API key is supplied.
 
 ## Without API keys
 Manual game entry, local collection management, ratings, statuses, statistics and local backups are designed to work without online catalog access. External artwork requires connectivity and is subject to availability and provider rights. Users are responsible for their own accounts, limits and applicable provider terms. MyGameList is not affiliated with RAWG or SteamGridDB. No third-party cover collection is planned to be bundled in the APK.
